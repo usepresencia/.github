@@ -60,7 +60,7 @@ Conheça as pessoas que fazem a Presencia acontecer.
 
 <table align="center">
   <tr>
-    <td align="center" width="33%">
+    <td align="center" valign="top" width="33%">
       <a href="https://github.com/engPisa">
         <img src="https://github.com/usepresencia/.github/blob/main/profile/assets/team/cesar-pisa.png?raw=true" width="120" height="120" alt="Cesar Pisa"/>
         <br />
@@ -69,7 +69,7 @@ Conheça as pessoas que fazem a Presencia acontecer.
       <br />
       <sub>Co-Fundador &amp; Engenheiro de Software</sub>
     </td>
-    <td align="center" width="33%">
+    <td align="center" valign="top" width="33%">
       <a href="https://www.linkedin.com/in/lucas-ant%C3%B4nio-luiz-ba180627a">
         <img src="https://github.com/usepresencia/.github/blob/main/profile/assets/team/lucas-antonio.png?raw=true" width="120" height="120" alt="Lucas Antônio"/>
         <br />
@@ -78,7 +78,7 @@ Conheça as pessoas que fazem a Presencia acontecer.
       <br />
       <sub>Diretor de Estratégia e Operações</sub>
     </td>
-    <td align="center" width="33%">
+    <td align="center" valign="top" width="33%">
       <a href="https://www.linkedin.com/in/natankainak">
         <img src="https://github.com/usepresencia/.github/blob/main/profile/assets/team/natan-kainak.png?raw=true" width="120" height="120" alt="Natan Kainak"/>
         <br />
