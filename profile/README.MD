@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://github.com/usepresencia/.github/blob/main/profile/assets/banner-v2.0.png?raw=true" width="1080" alt="Presencia: presença que converte"/>
+  <a href="https://presencia.com.br"><img src="https://github.com/usepresencia/.github/blob/main/profile/assets/banner-v3.0.png?raw=true" width="100%" alt="Grupo Presencia: a única assessoria que constrói a própria tecnologia para fazer sua marca vender. Presença que converte."/></a>
 </p>
 
 <p></p>
@@ -7,11 +7,15 @@
 
 <p align="center">
   <em>Ajudar empresas a aumentarem seu faturamento e lucrarem mais, através da abertura de novos canais de aquisição de cliente.</em>
-  <br/>
-  <a href="https://presencia.com.br"><strong>Conheça a Presencia »</strong></a>
-  <br/>
-  <br/>
-  <a href="https://blog.presencia.com.br">Blog</a>
+</p>
+
+<p align="center">
+  <a href="https://presencia.com.br"><img src="https://img.shields.io/badge/presencia.com.br-f37d16?style=for-the-badge" alt="Site da Presencia"/></a>
+  <a href="https://blog.presencia.com.br"><img src="https://img.shields.io/badge/Blog-1a1d23?style=for-the-badge&logo=rss&logoColor=f37d16" alt="Blog"/></a>
+  <a href="https://www.linkedin.com/company/usepresencia"><img src="https://img.shields.io/badge/LinkedIn-1a1d23?style=for-the-badge" alt="LinkedIn"/></a>
+  <a href="https://www.instagram.com/usepresencia/"><img src="https://img.shields.io/badge/Instagram-1a1d23?style=for-the-badge&logo=instagram&logoColor=f37d16" alt="Instagram"/></a>
+  <a href="https://www.facebook.com/usepresencia"><img src="https://img.shields.io/badge/Facebook-1a1d23?style=for-the-badge&logo=facebook&logoColor=f37d16" alt="Facebook"/></a>
+  <a href="mailto:contato@presencia.com.br"><img src="https://img.shields.io/badge/E--mail-1a1d23?style=for-the-badge&logo=maildotru&logoColor=f37d16" alt="E-mail"/></a>
 </p>
 
 ---
@@ -41,16 +45,12 @@ Negócios B2B ligados a saúde, bem-estar e estética: clínicas de estética, e
 
 ## 🧩 Ecossistema
 
-Cada peça do ecossistema carrega Presencia como raiz do nome, seguida de uma palavra que descreve sua função.
-
-| Produto | O que faz | Status | Link |
-|---------|-----------|--------|------|
-| **Assessoria Presencia** | Estratégia, marca, marketing, comercial e tecnologia própria na mesma operação. | No ar | [presencia.com.br](https://presencia.com.br) |
-| **Presencia News** | Conteúdo sobre marketing, atendimento e vendas para negócios de saúde, bem-estar e estética. | No ar | [blog.presencia.com.br](https://blog.presencia.com.br) |
-| **Presencia Omni** | Agente de IA humanizado que atende no WhatsApp, sem soar como robô de script fechado. | No ar | [omni.presencia.com.br](https://omni.presencia.com.br) |
-| **Presencia Flow** | Agenda automatizada: o cliente escolhe o horário, recebe confirmação e lembrete sozinho. | Em breve | |
-| **Presencia Draft** | Gestão inteligente de contratos: gera e atualiza documentos a partir de modelos existentes. | Em breve | |
-| **Presencia Horizon** | Gestão de projetos e tarefas: prazo, responsável e status de cada entrega em um só lugar. | Em breve | |
+| Ambientes | O que faz |
+| :-- | :-- |
+| <a href="https://presencia.com.br"><img src="https://github.com/usepresencia/.github/blob/main/profile/assets/products/assessoria.png?raw=true" width="48" height="48" alt="Assessoria Presencia" title="Assessoria Presencia"/></a> | Estratégia, marca, marketing, comercial e tecnologia própria na mesma operação |
+| <a href="https://omni.presencia.com.br"><img src="https://github.com/usepresencia/.github/blob/main/profile/assets/products/omni.png?raw=true" width="48" height="48" alt="Presencia Omni" title="Presencia Omni"/></a> | Agente de IA humanizado que atende no WhatsApp, sem soar como robô de script fechado |
+| <a href="https://blog.presencia.com.br"><img src="https://github.com/usepresencia/.github/blob/main/profile/assets/products/news.png?raw=true" width="48" height="48" alt="Presencia News" title="Presencia News"/></a> | Conteúdo sobre marketing, atendimento e vendas para negócios de saúde, bem-estar e estética |
+| <a href="https://kontal.presencia.com.br"><img src="https://github.com/usepresencia/.github/blob/main/profile/assets/products/kontal.png?raw=true" width="48" height="48" alt="Kontal" title="Kontal"/></a> | Controle financeiro simples: receitas, despesas e resultado do mês em um só lugar |
 
 ---
 
@@ -58,27 +58,39 @@ Cada peça do ecossistema carrega Presencia como raiz do nome, seguida de uma pa
 
 Conheça as pessoas que fazem a Presencia acontecer.
 
-<p align="center">
-  <a href="https://github.com/engPisa">
-    <img src="https://github.com/usepresencia/.github/blob/main/profile/assets/profile-picture.png?raw=true" width="50" alt="Cesar Pisa"/>
-    <br />
-    <sub><b>Cesar Pisa</b></sub>
-  </a>
-</p>
+<table align="center">
+  <tr>
+    <td align="center" width="33%">
+      <a href="https://github.com/engPisa">
+        <img src="https://github.com/usepresencia/.github/blob/main/profile/assets/team/cesar-pisa.png?raw=true" width="120" height="120" alt="Cesar Pisa"/>
+        <br />
+        <b>Cesar Pisa</b>
+      </a>
+      <br />
+      <sub>Co-Fundador &amp; Engenheiro de Software</sub>
+    </td>
+    <td align="center" width="33%">
+      <a href="https://www.linkedin.com/in/lucas-ant%C3%B4nio-luiz-ba180627a">
+        <img src="https://github.com/usepresencia/.github/blob/main/profile/assets/team/lucas-antonio.png?raw=true" width="120" height="120" alt="Lucas Antônio"/>
+        <br />
+        <b>Lucas Antônio</b>
+      </a>
+      <br />
+      <sub>Diretor de Estratégia e Operações</sub>
+    </td>
+    <td align="center" width="33%">
+      <a href="https://www.linkedin.com/in/natankainak">
+        <img src="https://github.com/usepresencia/.github/blob/main/profile/assets/team/natan-kainak.png?raw=true" width="120" height="120" alt="Natan Kainak"/>
+        <br />
+        <b>Natan Kainak</b>
+      </a>
+      <br />
+      <sub>Diretor Comercial e Relacionamento</sub>
+    </td>
+  </tr>
+</table>
 
 ---
-
-## 📫 Entre em Contato
-
-Conecte-se conosco!
-
-* 🌐 **Site:** [presencia.com.br](https://presencia.com.br)
-* 💼 **LinkedIn:** [Presencia](https://www.linkedin.com/company/usepresencia)
-* 📸 **Instagram:** [@usepresencia](https://www.instagram.com/usepresencia/)
-* 👍 **Facebook:** [Presencia](https://www.facebook.com/usepresencia)
-* 📧 **E-mail:** [contato@presencia.com.br](mailto:contato@presencia.com.br)
-
----
 <p align="center">
-  Presença que converte. (c) 2026 Grupo Presencia.
+  Presença que converte. © 2026 Grupo Presencia.
 </p>
